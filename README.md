@@ -77,3 +77,7 @@ npm run dev       # start dev server
 npm run build     # production build
 npm run preview   # preview production build
 ```
+
+## License
+
+The [MIT License](LICENSE) covers the trainer’s original code and all of its scrambles. Third-party materials retain their original licenses.
